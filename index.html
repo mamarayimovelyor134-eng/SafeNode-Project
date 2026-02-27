@@ -3,37 +3,64 @@ index.html
 <html lang="uz">
 <head>
     <meta charset="UTF-8">
-    <title>SafeNode - MMTT Loyihasi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeNode | MMTT Ekotizimi</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <style>
-        body { font-family: sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: auto; padding: 20px; background-color: #f4f4f4; }
-        h1 { color: #2c3e50; border-bottom: 2px solid #39FF14; }
-        .section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-        .highlight { color: #27ae60; font-weight: bold; }
+        :root { --neon-green: #39FF14; --dark-bg: #0d1117; --card-bg: #161b22; }
+        body { background-color: var(--dark-bg); color: #c9d1d9; font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; }
+        .container { max-width: 900px; margin: auto; padding: 40px 20px; }
+        header { text-align: center; border-bottom: 2px solid var(--neon-green); padding-bottom: 20px; margin-bottom: 40px; }
+        h1, h2 { color: var(--neon-green); text-transform: uppercase; letter-spacing: 2px; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .card { background: var(--card-bg); padding: 20px; border-radius: 12px; border: 1px solid #30363d; transition: 0.3s; }
+        .card:hover { border-color: var(--neon-green); box-shadow: 0 0 15px rgba(57, 255, 20, 0.2); }
+        .formula { background: #000; padding: 15px; border-radius: 8px; text-align: center; color: var(--neon-green); overflow-x: auto; }
+        .highlight { color: var(--neon-green); font-weight: bold; }
     </style>
 </head>
 <body>
+    <div class="container">
+        <header>
+            <h1>SafeNode: Mikro-Mobil Translyatsiya Tizimi</h1>
+            <p>Individual elektr transport vositalari uchun yagona "aqlli" ekotizim [cite: 4]</p>
+        </header>
 
-    <h1>Mikro-Mobil Translyatsiya Tizimi (MMTT)</h1>
-    
-    <div class="section">
-        <h2>1. [cite_start]Loyiha haqida umumiy ma'lumot [cite: 2]</h2>
-        [cite_start]<p>Asosiy maqsad - shaharlardagi individual elektr transport vositalari uchun yagona <span class="highlight">"aqlli" ekotizim</span> yaratishdir[cite: 4].</p>
+        <section class="card">
+            <h2>🚀 Loyiha Maqsadi</h2>
+            <p>Shaharlardagi skuterlar, velosipedlar va mopedlar uchun xavfsiz harakatlanish muhitini yaratish[cite: 4].</p>
+            <ul>
+                <li><span class="highlight">Xavfsizlik:</span> Real vaqtda ogohlantirish tizimi[cite: 7].</li>
+                <li><span class="highlight">Data Mining:</span> Shahar infratuzilmasi ma'lumotlarini yig'ish[cite: 8].</li>
+                <li><span class="highlight">Integratsiya:</span> "Smart City" konsepsiyasining bir qismi[cite: 9].</li>
+            </ul>
+        </section>
+
+        <div class="grid">
+            <section class="card">
+                <h2>💻 Hardware (Qurilma)</h2>
+                <ul>
+                    <li><strong>Protsessor:</strong> ESP32-S3 (AI imkoniyatlari bilan) [cite: 49]</li>
+                    <li><strong>Sensorlar:</strong> MPU6050 (Akselerometr), HC-SR04 (Ultrasonik) [cite: 51]</li>
+                    <li><strong>Aloqa:</strong> LTE Cat M1, Wi-Fi, Bluetooth [cite: 50]</li>
+                </ul>
+            </section>
+            <section class="card">
+                <h2>📡 V2X Tizimi</h2>
+                <p><strong>V2V:</strong> Avtomobillarni aniqlash[cite: 55].</p>
+                <p><strong>V2I:</strong> Svetofor signallari bilan aloqa[cite: 56].</p>
+                <p><strong>Avtonomlik:</strong> Quyosh energiyasi (Solar Power)[cite: 30].</p>
+            </section>
+        </div>
+
+        <section class="card" style="margin-top: 20px;">
+            <h2>📊 Yo'l Sifati Tahlili</h2>
+            <p>Xalqaro notekislik indeksi (IRI) bo'yicha hisoblash formulasi[cite: 58, 60]:</p>
+            <div class="formula">
+                $$IRI = \frac{1}{L} \int_{0}^{L} |z_s - z_u| dx$$
+            </div>
+        </section>
     </div>
-
-    <div class="section">
-        <h2>2. [cite_start]Asosiy vazifalar [cite: 5]</h2>
-        <ul>
-            [cite_start]<li><strong>Xavfsizlik:</strong> Real vaqtda ogohlantirish orqali baxtsiz hodisalarni kamaytirish[cite: 7].</li>
-            [cite_start]<li><strong>Data Mining:</strong> Infratuzilma va ekologiya haqida ma'lumotlar bazasini shakllantirish[cite: 8].</li>
-            [cite_start]<li><strong>Integratsiya:</strong> Transportni "Smart City" konsepsiyasiga aylantirish[cite: 9].</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>3. [cite_start]Texnik qismlar [cite: 23]</h2>
-        [cite_start]<p>Protsessor: <strong>ESP32-S3</strong> [cite: 49]</p>
-        [cite_start]<p>Datchiklar: MPU6050, HC-SR04, SDS011 [cite: 51]</p>
-    </div>
-
 </body>
 </html>
